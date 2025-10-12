@@ -1,0 +1,45 @@
+commit 862014d3dbf4a7dbb2004073b63bc90d4f9ef0aa (HEAD -> master)
+Author: P2P-GIT <amitrsharma83@gmail.com>
+Date:   Sun Oct 12 19:04:47 2025 -0400
+
+    First version of index2.html
+
+commit db0535c2b3d1372492b756ddb9a7fb200d74240f
+Author: P2P-GIT <amitrsharma83@gmail.com>
+Date:   Sun Oct 12 19:01:59 2025 -0400
+
+    First Version of index.html
+PS C:\Users\amitr\GIT-REPO> git add index3.txt
+fatal: pathspec 'index3.txt' did not match any files
+PS C:\Users\amitr\GI
+
+commit 862014d3dbf4a7dbb2004073b63bc90d4f9ef0aa (HEAD -> master)
+Author: P2P-GIT <amitrsharma83@gmail.com>
+Date:   Sun Oct 12 19:04:47 2025 -0400
+
+    First version of index2.html
+
+commit db0535c2b3d1372492b756ddb9a7fb200d74240f
+Author: P2P-GIT <amitrsharma83@gmail.com>
+Date:   Sun Oct 12 19:01:59 2025 -0400
+
+    First Version of index.html
+PS C:\Users\amitr\GIT-REPO> git add index3.txt
+fatal: pathspec 'index3.txt' did not match any files
+PS C:\Users\amitr\GI
+
+commit 862014d3dbf4a7dbb2004073b63bc90d4f9ef0aa (HEAD -> master)
+Author: P2P-GIT <amitrsharma83@gmail.com>
+Date:   Sun Oct 12 19:04:47 2025 -0400
+
+    First version of index2.html
+
+commit db0535c2b3d1372492b756ddb9a7fb200d74240f
+Author: P2P-GIT <amitrsharma83@gmail.com>
+Date:   Sun Oct 12 19:01:59 2025 -0400
+
+    First Version of index.html
+PS C:\Users\amitr\GIT-REPO> git add index3.txt
+fatal: pathspec 'index3.txt' did not match any files
+PS C:\Users\amitr\GI
+
